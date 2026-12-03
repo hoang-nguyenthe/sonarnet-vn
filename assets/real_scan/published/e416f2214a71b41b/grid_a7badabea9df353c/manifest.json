@@ -1,0 +1,67 @@
+{
+  "key": "grid_a7badabea9df353c",
+  "bbox": [
+    105.7,
+    19.0,
+    105.8,
+    19.1
+  ],
+  "row": 130,
+  "column": 37,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/e416f2214a71b41b/grid_a7badabea9df353c",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Data Space · Sentinel-1 GRD",
+  "band": "VV",
+  "time_scope": "Daily VV Process API mosaic; reference product is not exact per-pixel attribution",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261202T225041_20261202T225106_005732_00B053_9CB1_COG.SAFE",
+  "observation_day_utc": "2026-12-02",
+  "image_sha256": "331e45444751a95825f3a3c135ad376c4966f44880ae0ce76b7e9b568ace6921",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "8cb0176fb826f9de702240abc7c90280be9e04f9b279ab4fbd31b09c71728376",
+  "inference_pipeline": "detailed-vv-preview-land-coast-masked-v2",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 0.9577741622924805,
+    "excluded_candidates": []
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-03T07:48:23.332447+00:00",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        253.4210205078125,
+        120.09957885742188,
+        265.46563720703125,
+        131.059326171875
+      ],
+      "confidence": 0.6601155400276184,
+      "longitude": 105.72533626258374,
+      "latitude": 19.087736381590368
+    },
+    {
+      "id": 2,
+      "bbox_px": [
+        191.89524841308594,
+        104.85343170166016,
+        202.5059051513672,
+        116.68817901611328
+      ],
+      "confidence": 0.6365783214569092,
+      "longitude": 105.71925786882639,
+      "latitude": 19.089182538539173
+    }
+  ],
+  "catalog_checked_at": "2026-12-03T07:48:23.332426+00:00",
+  "valid_pixel_fraction": 1.0,
+  "source_provider": "copernicus"
+}
