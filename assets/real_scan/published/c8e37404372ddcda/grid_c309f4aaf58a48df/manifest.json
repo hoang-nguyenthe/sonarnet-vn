@@ -1,0 +1,67 @@
+{
+  "key": "grid_c309f4aaf58a48df",
+  "bbox": [
+    104.8,
+    8.3,
+    104.9,
+    8.4
+  ],
+  "row": 23,
+  "column": 28,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/c8e37404372ddcda/grid_c309f4aaf58a48df",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Data Space · Sentinel-1 GRD",
+  "band": "VV",
+  "time_scope": "Daily VV Process API mosaic; reference product is not exact per-pixel attribution",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261203T111823_20261203T111848_005740_00B091_3658_COG.SAFE",
+  "observation_day_utc": "2026-12-03",
+  "image_sha256": "893f31e3fa8ce32dff5e1e8f70acc2ca51ee1ddbbaeae9ff3c0abcc3d3eb4384",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "8cb0176fb826f9de702240abc7c90280be9e04f9b279ab4fbd31b09c71728376",
+  "valid_pixel_fraction": 1.0,
+  "catalog_checked_at": "2026-12-07T09:18:41.777664+00:00",
+  "inference_pipeline": "detailed-vv-preview-land-coast-masked-v2",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 0.9875898361206055,
+    "excluded_candidates": []
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-07T09:18:41.777691+00:00",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        115.33624267578125,
+        453.8262939453125,
+        130.23171997070312,
+        467.5068359375
+      ],
+      "confidence": 0.6040500998497009,
+      "longitude": 104.8119906231761,
+      "latitude": 8.355013030767442
+    },
+    {
+      "id": 2,
+      "bbox_px": [
+        93.9736557006836,
+        440.30181884765625,
+        105.9673843383789,
+        452.87750244140625
+      ],
+      "confidence": 0.5403512120246887,
+      "longitude": 104.80976274609566,
+      "latitude": 8.356387728452683
+    }
+  ],
+  "source_provider": "copernicus"
+}

@@ -1,0 +1,134 @@
+{
+  "key": "grid_63bd1ec9a40dc27c",
+  "bbox": [
+    110.6,
+    21.2,
+    110.7,
+    21.3
+  ],
+  "row": 152,
+  "column": 86,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/7666ad8940163c95/grid_63bd1ec9a40dc27c",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Data Space · Sentinel-1 GRD",
+  "band": "VV",
+  "time_scope": "Daily VV Process API mosaic; reference product is not exact per-pixel attribution",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261202T104059_20261202T104124_005725_00B01A_50F4_COG.SAFE",
+  "observation_day_utc": "2026-12-02",
+  "image_sha256": "066a0049ab1bd9ebe67554dd5445df93d6d7148570cb4372bbd96bb63d6c02d9",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "8cb0176fb826f9de702240abc7c90280be9e04f9b279ab4fbd31b09c71728376",
+  "valid_pixel_fraction": 1.0,
+  "catalog_checked_at": "2026-12-07T09:21:46.538435+00:00",
+  "inference_pipeline": "detailed-vv-preview-land-coast-masked-v2",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 0.4988574981689453,
+    "excluded_candidates": [
+      {
+        "id": 1,
+        "bbox_px": [
+          422.6829833984375,
+          321.06707763671875,
+          453.1868896484375,
+          351.48370361328125
+        ],
+        "confidence": 0.77674800157547,
+        "longitude": 110.64276708364487,
+        "latitude": 21.267160606384277,
+        "reason": "land_or_coastal_exclusion"
+      },
+      {
+        "id": 2,
+        "bbox_px": [
+          355.7659912109375,
+          334.1205749511719,
+          373.3685302734375,
+          351.3915710449219
+        ],
+        "confidence": 0.691437840461731,
+        "longitude": 110.63560227155685,
+        "latitude": 21.266527727246284,
+        "reason": "land_or_coastal_exclusion"
+      },
+      {
+        "id": 4,
+        "bbox_px": [
+          303.484130859375,
+          142.6121826171875,
+          328.0589599609375,
+          166.71630859375
+        ],
+        "confidence": 0.6797033548355103,
+        "longitude": 110.63083706498146,
+        "latitude": 21.284896069765093,
+        "reason": "land_or_coastal_exclusion"
+      },
+      {
+        "id": 5,
+        "bbox_px": [
+          424.78851318359375,
+          495.72210693359375,
+          461.52410888671875,
+          538.0331420898438
+        ],
+        "confidence": 0.6436691284179688,
+        "longitude": 110.64327698349952,
+        "latitude": 21.249523669481277,
+        "reason": "land_or_coastal_exclusion"
+      },
+      {
+        "id": 6,
+        "bbox_px": [
+          411.8201904296875,
+          566.7564697265625,
+          450.126953125,
+          609.4083251953125
+        ],
+        "confidence": 0.539875864982605,
+        "longitude": 110.64208726286888,
+        "latitude": 21.242570078372957,
+        "reason": "land_or_coastal_exclusion"
+      },
+      {
+        "id": 7,
+        "bbox_px": [
+          440.14215087890625,
+          392.0787353515625,
+          475.46380615234375,
+          434.14404296875
+        ],
+        "confidence": 0.36751219630241394,
+        "longitude": 110.64470732212067,
+        "latitude": 21.25965709090233,
+        "reason": "land_or_coastal_exclusion"
+      }
+    ]
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-07T09:21:46.538450+00:00",
+  "detections": [
+    {
+      "id": 3,
+      "bbox_px": [
+        439.505615234375,
+        376.82501220703125,
+        453.7457275390625,
+        390.6263427734375
+      ],
+      "confidence": 0.6828609108924866,
+      "longitude": 110.64361578822135,
+      "latitude": 21.262526789307593
+    }
+  ],
+  "source_provider": "copernicus"
+}

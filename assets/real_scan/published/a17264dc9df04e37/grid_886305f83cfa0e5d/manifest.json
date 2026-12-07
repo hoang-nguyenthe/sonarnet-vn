@@ -1,0 +1,55 @@
+{
+  "key": "grid_886305f83cfa0e5d",
+  "bbox": [
+    106.3,
+    9.3,
+    106.4,
+    9.4
+  ],
+  "row": 33,
+  "column": 43,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/a17264dc9df04e37/grid_886305f83cfa0e5d",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Data Space · Sentinel-1 GRD",
+  "band": "VV",
+  "time_scope": "Daily VV Process API mosaic; reference product is not exact per-pixel attribution",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261128T111022_20261128T111051_005667_00AE11_D288_COG.SAFE",
+  "observation_day_utc": "2026-11-28",
+  "image_sha256": "7129e5cbf956ede8e7d868e4252ef50c204bde34fd184594998f81baa5540f63",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "8cb0176fb826f9de702240abc7c90280be9e04f9b279ab4fbd31b09c71728376",
+  "valid_pixel_fraction": 1.0,
+  "catalog_checked_at": "2026-12-07T09:10:46.226844+00:00",
+  "inference_pipeline": "detailed-vv-preview-land-coast-masked-v2",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 1.0,
+    "excluded_candidates": []
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-07T09:10:46.226873+00:00",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        982.2364501953125,
+        300.8128662109375,
+        997.3800048828125,
+        311.992431640625
+      ],
+      "confidence": 0.6959690451622009,
+      "longitude": 106.39666095972062,
+      "latitude": 9.370077866315842
+    }
+  ],
+  "source_provider": "copernicus"
+}
