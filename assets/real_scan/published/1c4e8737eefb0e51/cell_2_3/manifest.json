@@ -1,0 +1,51 @@
+{
+  "source": "Copernicus Data Space · Sentinel-1 GRD",
+  "device": "cpu",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261205T110237_20261205T110306_005769_00B191_5E37_COG.SAFE",
+  "observation_day_utc": "2026-12-05",
+  "time_scope": "Daily VV Process API mosaic; reference product is not exact per-pixel attribution",
+  "bbox": [
+    108.0,
+    10.55,
+    108.1,
+    10.65
+  ],
+  "image_size": [
+    1024,
+    1024
+  ],
+  "confidence_threshold": 0.35,
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "image_sha256": "a49dbcd3a2fe06c05a758bbf382da5154262b516ff96daa313d1eed7de25da16",
+  "generated_at": "2026-12-08T03:11:27.463295+00:00",
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        324.8585205078125,
+        833.3085327148438,
+        333.75469970703125,
+        847.9231567382812
+      ],
+      "confidence": 0.6489209532737732,
+      "longitude": 108.0321588486433,
+      "latitude": 10.567908608913422
+    }
+  ],
+  "key": "cell_2_3",
+  "status": "processed",
+  "asset_dir": "assets/real_scan/published/1c4e8737eefb0e51/cell_2_3",
+  "band": "VV",
+  "inference_policy_sha256": "8cb0176fb826f9de702240abc7c90280be9e04f9b279ab4fbd31b09c71728376",
+  "inference_pipeline": "detailed-vv-preview-land-coast-masked-v2",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 1.0,
+    "excluded_candidates": []
+  },
+  "catalog_checked_at": "2026-12-08T03:11:27.463277+00:00",
+  "valid_pixel_fraction": 1.0,
+  "source_provider": "copernicus"
+}

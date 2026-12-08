@@ -1,0 +1,178 @@
+{
+  "key": "grid_5041f136e101965b",
+  "bbox": [
+    106.9,
+    10.4,
+    107.0,
+    10.5
+  ],
+  "row": 44,
+  "column": 49,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/87eb70e6b8e8bea3/grid_5041f136e101965b",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Data Space · Sentinel-1 GRD",
+  "band": "VV",
+  "time_scope": "Daily VV Process API mosaic; reference product is not exact per-pixel attribution",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261205T110237_20261205T110306_005769_00B191_5E37_COG.SAFE",
+  "observation_day_utc": "2026-12-05",
+  "image_sha256": "6201354bcafebd2b4aff14b421f37d06ef0e04aa991660c399807f3dcd777518",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "8cb0176fb826f9de702240abc7c90280be9e04f9b279ab4fbd31b09c71728376",
+  "valid_pixel_fraction": 1.0,
+  "catalog_checked_at": "2026-12-08T03:17:22.966216+00:00",
+  "inference_pipeline": "detailed-vv-preview-land-coast-masked-v2",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 0.20407676696777344,
+    "excluded_candidates": [
+      {
+        "id": 3,
+        "bbox_px": [
+          719.6952514648438,
+          754.8607177734375,
+          737.8279418945312,
+          772.309814453125
+        ],
+        "confidence": 0.648749053478241,
+        "longitude": 106.97116812467576,
+        "latitude": 10.425431126356125,
+        "reason": "land_or_coastal_exclusion"
+      },
+      {
+        "id": 8,
+        "bbox_px": [
+          534.8497314453125,
+          393.465087890625,
+          550.8199462890625,
+          409.605712890625
+        ],
+        "confidence": 0.5928657650947571,
+        "longitude": 106.95301121473312,
+        "latitude": 10.460787558555603,
+        "reason": "land_or_coastal_exclusion"
+      }
+    ]
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-08T03:17:22.966230+00:00",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        825.8431396484375,
+        735.6844482421875,
+        840.8314208984375,
+        749.7462158203125
+      ],
+      "confidence": 0.6700571775436401,
+      "longitude": 106.9813805937767,
+      "latitude": 10.427469205856324
+    },
+    {
+      "id": 2,
+      "bbox_px": [
+        960.5478515625,
+        305.9392395019531,
+        981.843505859375,
+        331.3823547363281
+      ],
+      "confidence": 0.6522279977798462,
+      "longitude": 106.99484332799912,
+      "latitude": 10.468880781531334
+    },
+    {
+      "id": 4,
+      "bbox_px": [
+        821.93408203125,
+        808.0654296875,
+        839.67822265625,
+        824.0137939453125
+      ],
+      "confidence": 0.6408608555793762,
+      "longitude": 106.98113341331482,
+      "latitude": 10.420308631658555
+    },
+    {
+      "id": 5,
+      "bbox_px": [
+        1003.097412109375,
+        448.65130615234375,
+        1018.97802734375,
+        466.00811767578125
+      ],
+      "confidence": 0.6312326192855835,
+      "longitude": 106.99873415231704,
+      "latitude": 10.455338895320892
+    },
+    {
+      "id": 6,
+      "bbox_px": [
+        872.5936279296875,
+        937.4068603515625,
+        887.0738525390625,
+        954.2535400390625
+      ],
+      "confidence": 0.6306635141372681,
+      "longitude": 106.98592126369476,
+      "latitude": 10.407633769512177
+    },
+    {
+      "id": 7,
+      "bbox_px": [
+        693.56298828125,
+        607.3316650390625,
+        718.63232421875,
+        630.60107421875
+      ],
+      "confidence": 0.6123402118682861,
+      "longitude": 106.96895484924316,
+      "latitude": 10.439554065465927
+    },
+    {
+      "id": 9,
+      "bbox_px": [
+        586.5761108398438,
+        634.710693359375,
+        601.4407348632812,
+        650.577880859375
+      ],
+      "confidence": 0.5835317373275757,
+      "longitude": 106.9580086350441,
+      "latitude": 10.437241768836975
+    },
+    {
+      "id": 10,
+      "bbox_px": [
+        956.890380859375,
+        723.28515625,
+        970.516845703125,
+        736.037353515625
+      ],
+      "confidence": 0.5525848865509033,
+      "longitude": 106.9941116809845,
+      "latitude": 10.42874401807785
+    },
+    {
+      "id": 11,
+      "bbox_px": [
+        984.3421630859375,
+        418.35968017578125,
+        997.3590087890625,
+        432.72344970703125
+      ],
+      "confidence": 0.4694727063179016,
+      "longitude": 106.99676275253296,
+      "latitude": 10.45844320654869
+    }
+  ],
+  "source_provider": "copernicus"
+}
