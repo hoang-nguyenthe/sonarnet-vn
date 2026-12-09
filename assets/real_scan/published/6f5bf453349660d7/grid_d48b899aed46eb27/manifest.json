@@ -1,0 +1,79 @@
+{
+  "key": "grid_d48b899aed46eb27",
+  "bbox": [
+    108.8,
+    19.7,
+    108.9,
+    19.8
+  ],
+  "row": 137,
+  "column": 68,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/6f5bf453349660d7/grid_d48b899aed46eb27",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Data Space · Sentinel-1 GRD",
+  "band": "VV",
+  "time_scope": "Daily VV Process API mosaic; reference product is not exact per-pixel attribution",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261207T104830_20261207T104900_005798_00B29C_627B_COG.SAFE",
+  "observation_day_utc": "2026-12-07",
+  "image_sha256": "8222a35e902722ea47802ddbaa3f131b01deb42b8e8eae98e9af0b2c5df7783e",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "8cb0176fb826f9de702240abc7c90280be9e04f9b279ab4fbd31b09c71728376",
+  "valid_pixel_fraction": 1.0,
+  "catalog_checked_at": "2026-12-09T12:26:35.064874+00:00",
+  "inference_pipeline": "detailed-vv-preview-land-coast-masked-v2",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 1.0,
+    "excluded_candidates": []
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-09T12:26:35.064894+00:00",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        968.52734375,
+        216.923583984375,
+        979.8154296875,
+        234.09326171875
+      ],
+      "confidence": 0.6671915054321289,
+      "longitude": 108.89513392448426,
+      "latitude": 19.777977693080903
+    },
+    {
+      "id": 2,
+      "bbox_px": [
+        52.80745315551758,
+        0,
+        63.52437973022461,
+        5.900588512420654
+      ],
+      "confidence": 0.4265914559364319,
+      "longitude": 108.80568026527762,
+      "latitude": 19.79971188532654
+    },
+    {
+      "id": 3,
+      "bbox_px": [
+        604.0275268554688,
+        244.17913818359375,
+        614.8162231445312,
+        257.8455505371094
+      ],
+      "confidence": 0.36973968148231506,
+      "longitude": 108.85951385498048,
+      "latitude": 19.77548707574606
+    }
+  ],
+  "source_provider": "copernicus"
+}
