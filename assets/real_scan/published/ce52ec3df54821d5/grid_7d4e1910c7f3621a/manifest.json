@@ -1,0 +1,124 @@
+{
+  "key": "grid_7d4e1910c7f3621a",
+  "bbox": [
+    108.1,
+    16.1,
+    108.2,
+    16.2
+  ],
+  "row": 101,
+  "column": 61,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/ce52ec3df54821d5/grid_7d4e1910c7f3621a",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Sentinel-1 GRD · RTC by Catalyst · hosted by Microsoft Planetary Computer",
+  "band": "VV",
+  "time_scope": "Single RTC acquisition; exact acquisition time retained, no multi-day mosaic",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261216T223518_20261216T223547_005936_00B760_rtc",
+  "observation_day_utc": "2026-12-16",
+  "image_sha256": "85b4e74b7152b2bf9dbc5bcc64185e32ce6a1eba334f44e28bbb0ae524d03dad",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "79033dec4a2c2e932ee9d9e74a36d997ad35a046aab42c6d58d345341c939f47",
+  "valid_pixel_fraction": 1.0,
+  "catalog_checked_at": "2026-12-17T22:52:40.108065+00:00",
+  "inference_pipeline": "detailed-vv-rtc-land-coast-masked-v1",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 0.43583202362060547,
+    "excluded_candidates": [
+      {
+        "id": 2,
+        "bbox_px": [
+          487.81817626953125,
+          607.895751953125,
+          499.88543701171875,
+          620.505615234375
+        ],
+        "confidence": 0.6703554391860962,
+        "longitude": 108.14822771549224,
+        "latitude": 16.1400194644928,
+        "reason": "land_or_coastal_exclusion"
+      }
+    ]
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-17T22:52:40.108078+00:00",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        938.8414306640625,
+        815.9881591796875,
+        955.0250244140625,
+        830.5814208984375
+      ],
+      "confidence": 0.6855690479278564,
+      "longitude": 108.19247394800186,
+      "latitude": 16.11960109472275
+    },
+    {
+      "id": 3,
+      "bbox_px": [
+        984.2221069335938,
+        783.8896484375,
+        1000.0089721679688,
+        798.499755859375
+      ],
+      "confidence": 0.6659306883811951,
+      "longitude": 108.19688628315926,
+      "latitude": 16.122734892368317
+    },
+    {
+      "id": 4,
+      "bbox_px": [
+        960.3156127929688,
+        874.6796264648438,
+        972.6329956054688,
+        886.7431030273438
+      ],
+      "confidence": 0.6608306169509888,
+      "longitude": 108.19438225626946,
+      "latitude": 16.113993030786517
+    },
+    {
+      "id": 5,
+      "bbox_px": [
+        990.86767578125,
+        857.4759521484375,
+        1003.815185546875,
+        871.3441162109375
+      ],
+      "confidence": 0.6539246439933777,
+      "longitude": 108.19739662408828,
+      "latitude": 16.11558495759964
+    },
+    {
+      "id": 6,
+      "bbox_px": [
+        1007.7758178710938,
+        933.1295166015625,
+        1020.4505004882812,
+        944.53466796875
+      ],
+      "confidence": 0.641059160232544,
+      "longitude": 108.19903448820115,
+      "latitude": 16.10831717848778
+    }
+  ],
+  "source_provider": "planetary",
+  "source_collection": "sentinel-1-rtc",
+  "source_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20261216T223518_20261216T223547_005936_00B760_rtc",
+  "source_asset_url": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/12/16/IW/DV/S1D_IW_GRDH_1SDV_20261216T223518_20261216T223547_005936_00B760_C2AE/measurement/iw-vv.rtc.tiff",
+  "source_acquired_at": "2026-12-16T22:35:33.263568Z",
+  "source_native_pixel_spacing_m": 10.0,
+  "radiometry": "terrain-corrected gamma0; 10*log10, fixed [-25,+5] dB; nearest-neighbour",
+  "license": "CC-BY-4.0"
+}

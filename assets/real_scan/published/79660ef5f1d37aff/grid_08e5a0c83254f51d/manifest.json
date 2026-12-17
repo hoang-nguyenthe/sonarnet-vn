@@ -1,0 +1,124 @@
+{
+  "key": "grid_08e5a0c83254f51d",
+  "bbox": [
+    106.3,
+    18.1,
+    106.4,
+    18.2
+  ],
+  "row": 121,
+  "column": 43,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/79660ef5f1d37aff/grid_08e5a0c83254f51d",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Sentinel-1 GRD · RTC by Catalyst · hosted by Microsoft Planetary Computer",
+  "band": "VV",
+  "time_scope": "Single RTC acquisition; exact acquisition time retained, no multi-day mosaic",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261217T110446_20261217T110511_005944_00B7A3_rtc",
+  "observation_day_utc": "2026-12-17",
+  "image_sha256": "8e8e026ea05aad73597476f34f301125eb176214c378d7debc302f6ae605b94b",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "79033dec4a2c2e932ee9d9e74a36d997ad35a046aab42c6d58d345341c939f47",
+  "valid_pixel_fraction": 1.0,
+  "catalog_checked_at": "2026-12-17T23:05:25.824815+00:00",
+  "inference_pipeline": "detailed-vv-rtc-land-coast-masked-v1",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 0.6974391937255859,
+    "excluded_candidates": [
+      {
+        "id": 6,
+        "bbox_px": [
+          900.4498291015625,
+          893.40234375,
+          948.8504638671875,
+          950.69482421875
+        ],
+        "confidence": 0.5585160851478577,
+        "longitude": 106.39029786586762,
+        "latitude": 18.109956192970277,
+        "reason": "land_or_coastal_exclusion"
+      }
+    ]
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-17T23:05:25.824837+00:00",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        908.0158081054688,
+        311.9937744140625,
+        934.8623657226562,
+        338.444580078125
+      ],
+      "confidence": 0.8275302648544312,
+      "longitude": 106.38998428583146,
+      "latitude": 18.168240314722063
+    },
+    {
+      "id": 2,
+      "bbox_px": [
+        897.02978515625,
+        216.27288818359375,
+        942.8211669921875,
+        262.4937438964844
+      ],
+      "confidence": 0.7602865695953369,
+      "longitude": 106.38983647227288,
+      "latitude": 18.176622723042964
+    },
+    {
+      "id": 3,
+      "bbox_px": [
+        157.77728271484375,
+        340.80718994140625,
+        178.65313720703125,
+        362.03851318359375
+      ],
+      "confidence": 0.7542267441749573,
+      "longitude": 106.31642726659774,
+      "latitude": 18.1656813621521
+    },
+    {
+      "id": 4,
+      "bbox_px": [
+        1002.2523193359375,
+        266.7919921875,
+        1024,
+        296.6485595703125
+      ],
+      "confidence": 0.7530385851860046,
+      "longitude": 106.39893810153008,
+      "latitude": 18.1724882543087
+    },
+    {
+      "id": 5,
+      "bbox_px": [
+        920.8997192382812,
+        852.450439453125,
+        963.2120971679688,
+        902.892822265625
+      ],
+      "confidence": 0.621182382106781,
+      "longitude": 106.39199764728546,
+      "latitude": 18.11428987979889
+    }
+  ],
+  "source_provider": "planetary",
+  "source_collection": "sentinel-1-rtc",
+  "source_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20261217T110446_20261217T110511_005944_00B7A3_rtc",
+  "source_asset_url": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/12/17/IW/DV/S1D_IW_GRDH_1SDV_20261217T110446_20261217T110511_005944_00B7A3_7244/measurement/iw-vv.rtc.tiff",
+  "source_acquired_at": "2026-12-17T11:04:58.804321Z",
+  "source_native_pixel_spacing_m": 10.0,
+  "radiometry": "terrain-corrected gamma0; 10*log10, fixed [-25,+5] dB; nearest-neighbour",
+  "license": "CC-BY-4.0"
+}
