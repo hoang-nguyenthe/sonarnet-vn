@@ -1,0 +1,134 @@
+{
+  "key": "grid_76b43a7eb3851557",
+  "bbox": [
+    105.7,
+    9.1,
+    105.8,
+    9.2
+  ],
+  "row": 31,
+  "column": 37,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/f2bb37c6ae763ab7/grid_76b43a7eb3851557",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Sentinel-1 GRD · RTC by Catalyst · hosted by Microsoft Planetary Computer",
+  "band": "VV",
+  "time_scope": "Single RTC acquisition; exact acquisition time retained, no multi-day mosaic",
+  "reference_product": "S1D_IW_GRDH_1SDV_20261222T111021_20261222T111050_006017_00BA34_rtc",
+  "observation_day_utc": "2026-12-22",
+  "image_sha256": "5c163f8d556565ee7b978fe7424f1fc74374db91d23dc7494f8d9241bf45d932",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "79033dec4a2c2e932ee9d9e74a36d997ad35a046aab42c6d58d345341c939f47",
+  "valid_pixel_fraction": 1.0,
+  "catalog_checked_at": "2026-12-24T07:16:57.064065+00:00",
+  "inference_pipeline": "detailed-vv-rtc-land-coast-masked-v1",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 0.9445343017578125,
+    "excluded_candidates": []
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-24T07:16:57.064084+00:00",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        960.6749267578125,
+        165.0287322998047,
+        974.807373046875,
+        182.2134552001953
+      ],
+      "confidence": 0.6592884063720703,
+      "longitude": 105.79450597167015,
+      "latitude": 9.183044815063475
+    },
+    {
+      "id": 2,
+      "bbox_px": [
+        980.224609375,
+        212.91290283203125,
+        997.39501953125,
+        235.04583740234375
+      ],
+      "confidence": 0.6357985734939575,
+      "longitude": 105.79656345844269,
+      "latitude": 9.178127014636992
+    },
+    {
+      "id": 3,
+      "bbox_px": [
+        1001.0894775390625,
+        267.7713623046875,
+        1018.1734619140625,
+        289.64862060546875
+      ],
+      "confidence": 0.6095572113990784,
+      "longitude": 105.79859682321548,
+      "latitude": 9.172782227396965
+    },
+    {
+      "id": 4,
+      "bbox_px": [
+        332.28515625,
+        680.4169921875,
+        354.872802734375,
+        706.05810546875
+      ],
+      "confidence": 0.5787447690963745,
+      "longitude": 105.73355263471603,
+      "latitude": 9.132301020622252
+    },
+    {
+      "id": 5,
+      "bbox_px": [
+        5.578907012939453,
+        767.2254028320312,
+        23.274520874023438,
+        788.5022583007812
+      ],
+      "confidence": 0.4505254924297333,
+      "longitude": 105.70140885878355,
+      "latitude": 9.124036735296249
+    },
+    {
+      "id": 6,
+      "bbox_px": [
+        15.634662628173828,
+        794.158935546875,
+        33.71320724487305,
+        814.623291015625
+      ],
+      "confidence": 0.38491111993789673,
+      "longitude": 105.70240956395865,
+      "latitude": 9.121446180343627
+    },
+    {
+      "id": 7,
+      "bbox_px": [
+        940.0604858398438,
+        109.94569396972656,
+        954.8087768554688,
+        129.0126190185547
+      ],
+      "confidence": 0.3770812451839447,
+      "longitude": 105.79252291321754,
+      "latitude": 9.188332113623618
+    }
+  ],
+  "source_provider": "planetary",
+  "source_collection": "sentinel-1-rtc",
+  "source_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20261222T111021_20261222T111050_006017_00BA34_rtc",
+  "source_asset_url": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/12/22/IW/DV/S1D_IW_GRDH_1SDV_20261222T111021_20261222T111050_006017_00BA34_7F9D/measurement/iw-vv.rtc.tiff",
+  "source_acquired_at": "2026-12-22T11:10:36.323726Z",
+  "source_native_pixel_spacing_m": 10.0,
+  "radiometry": "terrain-corrected gamma0; 10*log10, fixed [-25,+5] dB; nearest-neighbour",
+  "license": "CC-BY-4.0"
+}

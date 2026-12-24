@@ -1,0 +1,102 @@
+{
+  "key": "grid_dcc0cd9c4e58b682",
+  "bbox": [
+    102.9,
+    11.2,
+    103.0,
+    11.3
+  ],
+  "row": 52,
+  "column": 9,
+  "region_key": "vietnam",
+  "region_label": "Việt Nam",
+  "asset_dir": "assets/real_scan/published/9bb8a4120fc561e8/grid_dcc0cd9c4e58b682",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "status": "processed",
+  "source": "Copernicus Sentinel-1 GRD · RTC by Catalyst · hosted by Microsoft Planetary Computer",
+  "band": "VV",
+  "time_scope": "Single RTC acquisition; exact acquisition time retained, no multi-day mosaic",
+  "reference_product": "S1C_IW_GRDH_1SDV_20261221T111901_20261221T111931_010872_015C4F_rtc",
+  "observation_day_utc": "2026-12-21",
+  "image_sha256": "788c7db749f8d23c9b51465116a203a514ee4b8a05410e17061923a4f3575c4f",
+  "weights_sha256": "68c7fa1958032acae397f9e5a1e0b6d905cbcd489baa628893bd3237ba2b285b",
+  "device": "cpu",
+  "confidence_threshold": 0.35,
+  "inference_policy_sha256": "79033dec4a2c2e932ee9d9e74a36d997ad35a046aab42c6d58d345341c939f47",
+  "valid_pixel_fraction": 1.0,
+  "catalog_checked_at": "2026-12-24T07:20:30.876067+00:00",
+  "inference_pipeline": "detailed-vv-rtc-land-coast-masked-v1",
+  "inference_audit": {
+    "input_mask_version": "gshhg-2.3.7-full-maritime-seaward-500m-v2",
+    "input_mask_buffer_m": 500,
+    "allowed_pixel_fraction": 0.9181327819824219,
+    "excluded_candidates": [
+      {
+        "id": 2,
+        "bbox_px": [
+          838.9769287109375,
+          67.59355163574219,
+          874.2618408203125,
+          105.39537048339844
+        ],
+        "confidence": 0.7414195537567139,
+        "longitude": 102.98365423679351,
+        "latitude": 11.291553275287152,
+        "reason": "land_or_coastal_exclusion"
+      },
+      {
+        "id": 3,
+        "bbox_px": [
+          846.24267578125,
+          163.44631958007812,
+          877.9378662109375,
+          196.42587280273438
+        ],
+        "confidence": 0.634138286113739,
+        "longitude": 102.98418850302696,
+        "latitude": 11.282428115606308,
+        "reason": "land_or_coastal_exclusion"
+      },
+      {
+        "id": 4,
+        "bbox_px": [
+          811.906982421875,
+          221.66351318359375,
+          855.93505859375,
+          263.43084716796875
+        ],
+        "confidence": 0.3539661467075348,
+        "longitude": 102.98143759965896,
+        "latitude": 11.276313751935959,
+        "reason": "land_or_coastal_exclusion"
+      }
+    ]
+  },
+  "validation": "Synthetic-SAR-trained baseline; candidates require human verification. Real-domain accuracy not validated.",
+  "generated_at": "2026-12-24T07:20:30.876097+00:00",
+  "detections": [
+    {
+      "id": 1,
+      "bbox_px": [
+        105.9638671875,
+        999.432373046875,
+        136.98291015625,
+        1023.944091796875
+      ],
+      "confidence": 0.7789205312728882,
+      "longitude": 102.9118626356125,
+      "latitude": 11.20120232105255
+    }
+  ],
+  "source_provider": "planetary",
+  "source_collection": "sentinel-1-rtc",
+  "source_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20261221T111901_20261221T111931_010872_015C4F_rtc",
+  "source_asset_url": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/12/21/IW/DV/S1C_IW_GRDH_1SDV_20261221T111901_20261221T111931_010872_015C4F_4992/measurement/iw-vv.rtc.tiff",
+  "source_acquired_at": "2026-12-21T11:19:16.550792Z",
+  "source_native_pixel_spacing_m": 10.0,
+  "radiometry": "terrain-corrected gamma0; 10*log10, fixed [-25,+5] dB; nearest-neighbour",
+  "license": "CC-BY-4.0"
+}
